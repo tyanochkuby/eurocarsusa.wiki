@@ -18,6 +18,15 @@ Aby śledzić status swojego zamówienia, przejdź do sekcji "Śledzenie zamówi
 
 ## Rozwój
 
+### Technologie
+
+Projekt wykorzystuje następujące technologie:
+- ASP.NET Core 8.0
+- Blazor
+- Entity Framework Core
+- Bootstrap
+- jQuery
+
 ### Struktura projektu
 
 Projekt składa się z następujących głównych komponentów:
@@ -29,33 +38,23 @@ Projekt składa się z następujących głównych komponentów:
 Architektura projektu
 1. Warstwowa architektura
 Projekt EuroCarsUSA jest zorganizowany w sposób warstwowy, co ułatwia zarządzanie kodem i jego rozwój. Główne warstwy to:
-•	Warstwa prezentacji: Odpowiada za interfejs użytkownika i interakcje z użytkownikiem. W projekcie Blazor, widoki są zorganizowane w katalogu Views.
-•	Warstwa logiki biznesowej: Zawiera logikę aplikacji, kontrolery oraz usługi. Kontrolery znajdują się w katalogu Controllers, a usługi w katalogu Services.
-•	Warstwa dostępu do danych: Odpowiada za komunikację z bazą danych. Modele danych znajdują się w katalogu Models, a kontekst bazy danych w katalogu Data.
+- Warstwa prezentacji: Odpowiada za interfejs użytkownika i interakcje z użytkownikiem. W projekcie Blazor, widoki są zorganizowane w katalogu Views.
+- Warstwa logiki biznesowej: Zawiera logikę aplikacji, kontrolery oraz usługi. Kontrolery znajdują się w katalogu Controllers, a usługi w katalogu Services.
+- Warstwa dostępu do danych: Odpowiada za komunikację z bazą danych. Modele danych znajdują się w katalogu Models, a kontekst bazy danych w katalogu Data.
 2. Wzorce projektowe
 a. Dependency Injection (DI)
-Projekt korzysta z wstrzykiwania zależności, co ułatwia zarządzanie zależnościami między komponentami oraz testowanie. Przykładem jest wstrzykiwanie lokalizatora ciągów znaków (IStringLocalizer) oraz innych usług w kontrolerach i widokach.
+Projekt korzysta z wstrzykiwania zależności, co ułatwia zarządzanie zależnościami między komponentami oraz testowanie. Konfigurację DI znajdziesz w `Program.cs`
 b. Repository Pattern
-W projekcie zastosowano wzorzec repozytorium, który oddziela logikę dostępu do danych od logiki biznesowej. Repozytoria, takie jak ICarRepository i IDetailPageFormRepository, są odpowiedzialne za operacje CRUD na danych.
+W projekcie zastosowano wzorzec repozytorium, który oddziela logikę dostępu do danych od logiki biznesowej. Wszystkie repozytoria znajdują się w folderze `Data/Repositories`
 c. Partial Views
-W projekcie używane są widoki częściowe (Partial Views), co pozwala na ponowne wykorzystanie kodu HTML w różnych miejscach aplikacji. Przykładem jest użycie widoku częściowego _Button w różnych widokach.
+W projekcie używane są widoki częściowe (Partial Views), co pozwala na ponowne wykorzystanie kodu HTML w różnych miejscach aplikacji. Komponenty znajdziesz w `Views/Share/Components
 d. Validation
 Projekt korzysta z walidacji po stronie klienta i serwera. Walidacja po stronie klienta jest realizowana za pomocą jQuery Validation Plugin, a po stronie serwera za pomocą atrybutów walidacji w modelach danych.
-3. Blazor Components
-Projekt wykorzystuje komponenty Blazor, co pozwala na tworzenie interaktywnych i dynamicznych interfejsów użytkownika. Przykładem jest komponent EditableField<int>, który jest renderowany w widoku Index.cshtml.
-4. Localization
-Projekt wspiera lokalizację, co pozwala na łatwe tłumaczenie interfejsu użytkownika na różne języki. Lokalizator ciągów znaków (IStringLocalizer) jest używany do tłumaczenia tekstów w widokach.
-5. AJAX
-Projekt wykorzystuje AJAX do dynamicznego ładowania i aktualizowania zawartości strony bez konieczności jej przeładowania. Przykładem jest funkcja addForm(), która dynamicznie dodaje nowe formularze zamówień.
+3. Localization
+Projekt wspiera lokalizację, co pozwala na łatwe tłumaczenie interfejsu użytkownika na różne języki. Wstrzykamy Localizer i wykorzystujemy w widokach.
+4. AJAX
+Projekt wykorzystuje AJAX do dynamicznego ładowania i aktualizowania zawartości strony bez konieczności jej przeładowania. 
 
-### Technologie
-
-Projekt wykorzystuje następujące technologie:
-- ASP.NET Core 8.0
-- Blazor
-- Entity Framework Core
-- Bootstrap
-- jQuery
 
 ### Dodawanie nowych funkcji
 
