@@ -270,3 +270,6 @@ public partial class FixGerCarsCount : Migration
 }
 ```
 
+![image](https://github.com/user-attachments/assets/32e385b3-7f95-4119-8f67-90976a6c9bd7)
+
+
