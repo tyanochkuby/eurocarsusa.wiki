@@ -1,5 +1,40 @@
 Warstwa aplikacji w projekcie EuroCarsUSA jest odpowiedzialna za logikę biznesową aplikacji. To tutaj znajdują się serwisy, które przetwarzają dane, zarządzają operacjami biznesowymi oraz komunikują się z warstwą dostępu do danych. Serwisy w tej warstwie działają głównie na ViewModelach, co pozwala na oddzielenie logiki biznesowej od logiki prezentacji.
 
+- [ViemModele](#viemmodele)
+- [Interfejsy](#interfejsy)
+- [Serwisy](#serwisy)
+  - [CatalogEditingService](#catalogeditingservice)
+  - [CookieService](#cookieservice)
+  - [CustomOrderService](#customorderservice)
+  - [EmailService](#emailservice)
+  - [RecommendationService](#recommendationservice)
+  - [StatisticsService](#statisticsservice)
+  - [RecaptchaService](#recaptchaservice)
+
+## ViemModele
+
+ViewModele są klasami, które reprezentują dane wyświetlane w interfejsie użytkownika. Serwisy w warstwie aplikacji działają głównie na ViewModelach, co pozwala na oddzielenie logiki biznesowej od logiki prezentacji. ViewModele są używane do przekazywania danych między serwisami a widokami.
+
+Przykłady ViewModeli
+
+```c#
+public class CustomOrderViewModel
+{
+    public Guid Id { get; set; }
+    public List<FormViewModel> Forms { get; set; }
+    public string Email { get; set; }
+    public string Name { get; set; }
+    public string PhoneNumber { get; set; }
+    public OrderStatus Status { get; set; }
+    public DateTime TimeStamp { get; set; }
+}
+```
+
+
+
+## Interfejsy
+Interfejsy definiują kontrakty dla serwisów, co umożliwia łatwe testowanie i wymienność implementacji. Każdy serwis implementuje odpowiedni interfejs, co zapewnia spójność i zgodność z określonymi wymaganiami.
+
 ## Serwisy
 
 Serwisy są klasami, które implementują logikę biznesową aplikacji. Każdy serwis jest odpowiedzialny za określony obszar funkcjonalności. Serwisy są rejestrowane w kontenerze DI w pliku `Program.cs`, co umożliwia ich łatwe wstrzykiwanie do kontrolerów i innych serwisów. Poniżej są zadokumentowane wszystkie serwisy aplikacji
@@ -147,3 +182,4 @@ Parametry:
 
 Zwraca:
 - Task<bool>: true, jeśli odpowiedź reCAPTCHA jest prawidłowa, w przeciwnym razie false.
+
