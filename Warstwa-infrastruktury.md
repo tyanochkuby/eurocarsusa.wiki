@@ -19,4 +19,20 @@ Klasa EnumHelper zawiera metody pomocnicze do pracy z enum. Umożliwia konwersj�
 `EuroCarsUSA.Extensions.EmailSettings`
 Klasa EmailSettings jest używana do przechowywania ustawień konfiguracyjnych dla usługi e-mail. Ustawienia te są pobierane z pliku konfiguracyjnego appsettings.json.
 
+##Pobieranie Danych z Konfiguracji
+
+Dane konfiguracyjne są pobierane z pliku appsettings.json za pomocą metody Configure w Program.cs. Poniżej znajduje się przykład, jak pobierane są ustawienia dla ciasteczek, e-mail oraz klucza reCAPTCHA.
+Przykład pobierania danych z konfiguracji w `Program.cs`
+
+```c#
+builder.Services.Configure<CookieNames>(
+            builder.Configuration.GetSection("CookieNames")
+        );
+builder.Services.Configure<EmailSettings>(
+               builder.Configuration.GetSection("EmailSettings")
+        );
+builder.Services.Configure<string>(
+    builder.Configuration.GetSection("CaptchaSecretKey")
+);
+```
 
