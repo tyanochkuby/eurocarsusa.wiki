@@ -9,16 +9,16 @@ Warstwa prezentacji odpowiada za interakcję użytkownika z aplikacją. W tym pr
 W katalogu `Views/` znajdują się pliki widoków dla różnych obszarów aplikacji.
 
 1. **Account**  
-   Zawiera widoki powiązane z zarządzaniem kontem użytkownika, w tym: logowanie a rejestracja. (pliki `Login` i `Register`)
+   Zawiera widoki powiązane z zarządzaniem kontem użytkownika, w tym: logowanie a rejestracja. (pliki `Login.cshtml` i `Register.cshtml`)
 
 2. **Admin**  
-   Widoki przeznaczone dla panelu administracyjnego. (pliki `Edit Catalog`, `Orders`, `Statistics`)
+   Widoki przeznaczone dla panelu administracyjnego. (pliki `Edit Catalog.cshtml`, `Orders.cshtml`, `Statistics.cshtml`)
 
 3. **CustomOrder**  
-   Widoki obsługujące proces składania i zarządzania indywidualnymi zamówieniami. (pliki `Index`, `Order` i dodatkowe `Thanks` i `OrderNotFound`)
+   Widoki obsługujące proces składania i zarządzania indywidualnymi zamówieniami. (pliki `Index.cshtml`, `Order.cshtml` i dodatkowe `Thanks.cshtml` i `OrderNotFound.cshtml`)
 
 4. **Home**  
-   Widoki główne. (pliki `Index`, `Catalog`, `GetCars`, `Detail` i dodatkowe `Likes` i `Privacy`)
+   Widoki główne. (pliki `Index.cshtml`, `Catalog.cshtml`, `GetCars.cshtml`, `Detail.cshtml` i dodatkowe `Likes.cshtml` i `Privacy.cshtml`)
 
 5. **Shared**  
    Wspólne widoki używane w wielu miejscach aplikacji, takie jak `_Layout.cshtml` wraz z mniejszymi komponentami aplikacji.
@@ -29,10 +29,10 @@ W katalogu `Views/` znajdują się pliki widoków dla różnych obszarów aplika
 W katalogu `Views/Shared/Components` przechowywane są komponenty aplikacji. Te komponenty stanowią integralną część aplikacji. Dostarczają elastyczną strukturę i umożliwiają ich użycie w różnych częściach aplikacji bez konieczności ręcznego duplikowania kodu. Rozdzielam je na dwie części:
 
 1. **Proste**  
-   Komponenty bazowe, stworzone w oparciu o wytyczne Google Material Design. Są to pliki: `_Icon`, `_Button`, `_IconButton`, `Checkbox`, `Switch`, `_ListItem`, `_LineEdit`, `_ExpandButton`, `_TextEdit`, `_FAB`
+   Komponenty bazowe, stworzone w oparciu o wytyczne Google Material Design. Są to pliki: `_Icon.cshtml`, `_Button.cshtml`, `_IconButton.cshtml`, `Checkbox.cshtml`, `Switch.cshtml`, `_ListItem.cshtml`, `_LineEdit.cshtml`, `_ExpandButton.cshtml`, `_TextEdit.cshtml`, `_FAB.cshtml`.
 
 2. **Złożone**  
-   Komponenty stworzone na własne potrzeby projektu. Są to pliki:  `_CarCard`, `_EditCar`, `_CustomOrderForm`,  `_EditableField`,  `_EnumDropdown`, `_ImageEditor`, `_MultipleChoiceDropdown` 
+   Komponenty stworzone na własne potrzeby projektu. Są to pliki:  `_CarCard.cshtml`, `_EditCar.cshtml`, `_CustomOrderForm.cshtml`,  `_EditableField.cshtml`,  `_EnumDropdown.cshtml`, `_ImageEditor.cshtml`, `_MultipleChoiceDropdown.cshtml`.
 
 ---
 
