@@ -65,4 +65,4 @@ Aby dodać nową funkcję do projektu, wykonaj poniższe kroki:
 
 ## Licencja
 
-Projekt EuroCarsUSA jest udostępniany na licencji MIT. Szczegółowe informacje na temat licencji można znaleźć w pliku `LICENSE.md`.
+Projekt EuroCarsUSA jest udostępniany na licencji Apache. Szczegółowe informacje na temat licencji można znaleźć w pliku `LICENSE.md`.
