@@ -21,23 +21,25 @@
 Dzięki tej konfiguracji proces CI/CD jest zautomatyzowany i dostosowany do różnych środowisk pracy.
 
 
-Views/
-1) Account
-2) Admin
-3) CustomOrder
-4) Home
-5) Shared
+##Views/
+1) **Account**
+2) **Admin**
+3) **CustomOrder**
+4) **Home**
+5) **Shared**
 
-Views/Shared/Components
+###Views/Shared/Components
 1) Models
 2) Views
 
-wwwroot/
+---
+
+## wwwroot/
 1) CSS: 
 2) JavaScript:
 3) Icons:
 
-libraries:
+## biblioteki:
 1) bootstrap
 2) PhotoSwipe
 
