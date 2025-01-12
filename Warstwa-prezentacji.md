@@ -26,13 +26,16 @@ W katalogu `Views/` znajdują się pliki widoków dla różnych obszarów aplika
 ---
 
 ### Views/Shared/Components
-W katalogu `Views/Shared/Components` przechowywane są:
+W katalogu `Views/Shared/Components` przechowywane są komponenty aplikacji. Te komponenty stanowią integralną część aplikacji. Dostarczają elastyczną strukturę i umożliwiają ich użycie w różnych częściach aplikacji bez konieczności ręcznego duplikowania kodu. Rozdzielam je na dwie części:
 
-1. **Models**  
-   Modele danych używane przez komponenty widoków.
+1. **Proste**  
+   Komponenty bazowe, stworzone w oparciu o wytyczne Google Material Design.
 
-2. **Views**  
-   Widoki renderujące konkretne komponenty, np. przyciski, listy rozwijane itp.
+2. **Złożone**  
+   Komponenty stworzone na własne potrzeby projektu.
+
+Warto dodać, że część komponentów posiada własne modele i nie wymaga inicjalizacji wszystkich pól. Natomiast inne używają modelu typu "dynamic" i wymagają podania wartości dla wszystkich pól.
+
 
 ---
 
