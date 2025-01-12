@@ -9,16 +9,16 @@ Warstwa prezentacji odpowiada za interakcję użytkownika z aplikacją. W tym pr
 W katalogu `Views/` znajdują się pliki widoków dla różnych obszarów aplikacji.
 
 1. **Account**  
-   Zawiera widoki powiązane z zarządzaniem kontem użytkownika, w tym: logowanie a rejestracja. (pliki "Login" i "Register")
+   Zawiera widoki powiązane z zarządzaniem kontem użytkownika, w tym: logowanie a rejestracja. (pliki `Login` i `Register`)
 
 2. **Admin**  
-   Widoki przeznaczone dla panelu administracyjnego. (pliki "Edit Catalog", "Orders", "Statistics")
+   Widoki przeznaczone dla panelu administracyjnego. (pliki `Edit Catalog`, `Orders`, `Statistics`)
 
 3. **CustomOrder**  
-   Widoki obsługujące proces składania i zarządzania indywidualnymi zamówieniami. (pliki "Index", "Order" i dodatkowe "Thanks" i "OrderNotFound")
+   Widoki obsługujące proces składania i zarządzania indywidualnymi zamówieniami. (pliki `Index`, `Order` i dodatkowe `Thanks` i `OrderNotFound`)
 
 4. **Home**  
-   Widoki główne. (pliki "Index", "Catalog", "GetCars", "Detail" i dodatkowe "Likes" i "Privacy")
+   Widoki główne. (pliki `Index`, `Catalog`, `GetCars`, `Detail` i dodatkowe `Likes` i `Privacy`)
 
 5. **Shared**  
    Wspólne widoki używane w wielu miejscach aplikacji, takie jak `_Layout.cshtml` wraz z mniejszymi komponentami aplikacji.
