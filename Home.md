@@ -22,7 +22,6 @@ Aby śledzić status swojego zamówienia, przejdź do sekcji "Śledzenie zamówi
 
 Projekt wykorzystuje następujące technologie:
 - ASP.NET Core 8.0
-- Blazor
 - Entity Framework Core
 - Bootstrap
 - jQuery
