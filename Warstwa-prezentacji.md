@@ -42,12 +42,10 @@ Katalog `wwwroot/` zawiera zasoby statyczne, które są bezpośrednio dostępne 
 1. **CSS**  
    Pliki stylów, w tym:
    - `site.css` — główne style aplikacji.
-   - Style niestandardowe dla różnych komponentów.
 
 2. **JavaScript**  
    Pliki skryptów JavaScript, w tym:
-   - `site.js` — główny plik JavaScript.
-   - Skrypty odpowiadające za specyficzne funkcje.
+   - `site.js` — nieduży plik JavaScript w którym znajdują się niektóre specyficzne funkcje używane w różnych miejscach. Większość JavaScript skryptów znajduje się bezpośrednią kolo w miejscach je używania w plikach `.cshtml`
 
 3. **Icons**  
    Zasoby graficzne, takie jak ikony SVG, używane w interfejsie użytkownika.
@@ -58,12 +56,12 @@ Katalog `wwwroot/` zawiera zasoby statyczne, które są bezpośrednio dostępne 
 W projekcie wykorzystano następujące biblioteki:
 
 1. **Bootstrap**  
-   Służy do tworzenia responsywnego układu oraz stylizowania komponentów.
+   Służy do tworzenia responsywnego układu oraz stylizowania komponentów. Wykorzystuje się w 95% HTML.
 
 2. **PhotoSwipe**  
-   Wykorzystywana do obsługi galerii zdjęć i wyświetlania ich w formie interaktywnego lightboxa.
+   Wykorzystywana do obsługi galerii zdjęć w `Detail.cshtml`.
 
 ---
 
 ### Uwagi końcowe
-Dokumentacja ta opisuje tylko część frontendową projektu. Szczegóły dotyczące backendu i logiki aplikacji znajdują się w osobnych sekcjach.
+Dokumentacja ta opisuje tylko część frontendową projektu!
