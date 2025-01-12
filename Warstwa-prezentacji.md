@@ -8,7 +8,7 @@ bla bla bla bla bla bla bla bla bla bla bla bla
 4) **Home**
 5) **Shared**
 
-- ## Views/Shared/Components
+## Views/Shared/Components
 1) Models
 2) Views
 
