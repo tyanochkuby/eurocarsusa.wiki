@@ -1,6 +1,6 @@
 # CI/CD
 
-<<co to jest>>
+//co to jest
 
 1. **Production (prod)** - obsługiwane przez branch `main`, z deploymentem na serwer **eurocarusa.eu**.
 2. **Development (dev)** - obsługiwane przez branch `dev`, z deploymentem na współdzielony serwer IIS za pomocą VPN. Aktualnie wykorzystuje serwer WMI UAM
