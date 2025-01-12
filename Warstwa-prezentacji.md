@@ -1,5 +1,3 @@
-# CI/CD
-
 //co to jest
 ---
 
