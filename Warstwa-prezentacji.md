@@ -1,4 +1,4 @@
-bla bla bla bla bla bla bla bla bla bla bla bla
+co to jest
 ## Views/
 1) **Account**
 2) **Admin**
