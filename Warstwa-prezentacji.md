@@ -29,7 +29,7 @@ W katalogu `Views/` znajdują się pliki widoków dla różnych obszarów aplika
 W katalogu `Views/Shared/Components` przechowywane są komponenty aplikacji. Te komponenty stanowią integralną część aplikacji. Dostarczają elastyczną strukturę i umożliwiają ich użycie w różnych częściach aplikacji bez konieczności ręcznego duplikowania kodu. Rozdzielam je na dwie części:
 
 1. **Proste**  
-   Komponenty bazowe, stworzone w oparciu o wytyczne Google Material Design. Są to pliki: `_Icon`, `_Button`, `_IconButton`, `Checkbox`, `Switch`, `_ListItem`, `_LineEdit`, `_ExpandButton`, `_TextEdit`, `_FAB`, ``,
+   Komponenty bazowe, stworzone w oparciu o wytyczne Google Material Design. Są to pliki: `_Icon`, `_Button`, `_IconButton`, `Checkbox`, `Switch`, `_ListItem`, `_LineEdit`, `_ExpandButton`, `_TextEdit`, `_FAB`
 
 2. **Złożone**  
    Komponenty stworzone na własne potrzeby projektu. Są to pliki:  `_CarCard`, `_EditCar`, `_CustomOrderForm`,  `_EditableField`,  `_EnumDropdown`, `_ImageEditor`, `_MultipleChoiceDropdown` 
