@@ -36,3 +36,31 @@ builder.Services.Configure<string>(
 );
 ```
 
+### Dodanie nowych tłumaczeń
+
+1. Dodaj nową zmienną do `Localizer.cs`
+
+```c#
+public string NewTranslation = _localizer[nameof(NewTranslation)]
+```
+
+2. Dodaj tłumaczenia do resx plików (en, pl_PL i ru) z kluczem będącym nazwą zmiennej jak we wzorze:
+
+```xml
+<data name="NewTranslation">
+  <value>Nowe tłumaczenie</value>
+</data>
+```
+
+3. Wstrzyknij Localizer do widoku, jeśli jeszcze nie został on wstrzyknięty
+
+```c#
+@using EuroCarsUsa.Resources
+@inject Localizer localizer
+```
+
+4. Korzystaj z tłumaczeń
+
+```html
+<p> @localizer.NewTranslation </p>
+```
