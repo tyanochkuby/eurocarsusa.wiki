@@ -1,9 +1,6 @@
 # CI/CD
 
 //co to jest
-
-1. **Production (prod)** - obsługiwane przez branch `main`, z deploymentem na serwer **eurocarusa.eu**.
-2. **Development (dev)** - obsługiwane przez branch `dev`, z deploymentem na współdzielony serwer IIS za pomocą VPN. Aktualnie wykorzystuje serwer WMI UAM
 ---
 
 ## Zasady działania
@@ -21,14 +18,14 @@
 Dzięki tej konfiguracji proces CI/CD jest zautomatyzowany i dostosowany do różnych środowisk pracy.
 
 
-## Views/
+- ## Views/
 1) **Account**
 2) **Admin**
 3) **CustomOrder**
 4) **Home**
 5) **Shared**
 
-### Views/Shared/Components
+- ### Views/Shared/Components
 1) Models
 2) Views
 
