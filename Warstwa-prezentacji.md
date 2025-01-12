@@ -65,5 +65,3 @@ W projekcie wykorzystano następujące biblioteki:
 
 ### Uwagi końcowe
 Warto dodać, że część komponentów posiada własne modele i nie wymaga inicjalizacji wszystkich pól. Natomiast inne używają modelu typu "dynamic" i wymagają podania wartości dla wszystkich pól.
-
-Dokumentacja ta opisuje tylko część frontendową projektu!
